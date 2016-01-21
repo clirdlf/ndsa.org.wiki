@@ -8,3 +8,9 @@ $ vim .htaccess
 ```
 
 From there, type `3wDA` and the new url. Then, `ESC` and `:x`. 
+
+The top line should read something like this:
+
+```
+Redirect 301 / http://ndsa.diglib.org
+```
